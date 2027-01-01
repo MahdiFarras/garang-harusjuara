@@ -12,4 +12,4 @@ Tim harusjuara!, MANIVEST Business Challenge 2027
 
 Seluruh isi halaman ada di `index.html`. `og.jpg` adalah gambar pratinjau saat tautan dibagikan. Tidak perlu proses build.
 
-Status: masih rancangan dan belum diuji. Sambungan tungku arang dan tangki uap harus dicek ahli dulu sebelum dibuat.
+Status: masih rancangan dan belum diuji. Sambungan tungku arang dan ketel uap harus dicek ahli dulu sebelum dibuat.
